@@ -10,10 +10,10 @@
 
 ## 💫 About Me
 
-* 🎓 **Academic Background:** Pursuing B.Tech in Computer Science & Engineering (3rd Year).
-* 🛡️ **Security Focus:** Exploring Web Application Security, Penetration Testing, Operating System Hardening, and Fundamental Cryptography.
-* 💻 **Technical Core:** Data Structures & Algorithms using Python, Modern Frontend Architecture, and Secure Coding Practices.
-* 📖 **Foundational Knowledge:** Deep interest in Operating Systems, Computer Networks, Database Management Systems, and Web Application Penetration Testing.
+- 🎓 **Academic Background:** Pursuing B.Tech in Computer Science & Engineering (3rd Year).
+- 🛡️ **Security Focus:** Exploring Web Application Security, Penetration Testing, Operating System Hardening, and Fundamental Cryptography.
+- 💻 **Technical Core:** Data Structures & Algorithms using Python, Modern Frontend Architecture, and Secure Coding Practices.
+- 📖 **Foundational Knowledge:** Deep interest in Operating Systems, Computer Networks, Database Management Systems, and Web Application Penetration Testing.
 
 ---
 
@@ -22,18 +22,18 @@
 ### 🌐 **Smart Hassle Solver**
 > * https://kritika-2006.github.io/project/ *
 
-* **Workflow Optimization:** Designed to streamline user workflow and daily hassle management with an intuitive user interface.
-* **Responsive Engineering:** Built using core HTML5 & CSS3 standards with clean, maintainable code.
-* **Interactive UI:** Focused on modern layout design, smooth navigation, and optimized user experience.
+- **Workflow Optimization:** Designed to streamline user workflow and daily hassle management with an intuitive user interface.
+- **Responsive Engineering:** Built using core HTML5 & CSS3 standards with clean, maintainable code.
+- **Interactive UI:** Focused on modern layout design, smooth navigation, and optimized user experience.
 
 ---
 
 ### 📚 **DSA & Problem Solving Vault**
 > https://github.com/kritika-2006/Dsa
 
-* **Continuous Integration:** Automated sync pipeline linking LeetCode submissions directly to GitHub.
-* **Language Focus:** Well-structured data structures and algorithmic implementations in Python.
-* **Streak Tracking:** Maintains daily problem-solving consistency and logic refinement.
+- **Continuous Integration:** Automated sync pipeline linking LeetCode submissions directly to GitHub.
+- **Language Focus:** Well-structured data structures and algorithmic implementations in Python.
+- **Streak Tracking:** Maintains daily problem-solving consistency and logic refinement.
 
 ---
 
@@ -57,8 +57,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kritika-2006&theme=dark&hide_border=true" width="49%" alt="GitHub Streak" />
-<img src="https://github-readme-stats.vercel.app/api?username=kritika-2006&show_icons=true&theme=dark&hide_border=true&count_private=true" width="49%" alt="GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kritika-2006&theme=dark&hide_border=true&v=2" width="49%" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=kritika-2006&show_icons=true&theme=dark&hide_border=true&count_private=true&v=2" width="49%" alt="GitHub Stats" />
 
 </div>
 
@@ -70,12 +70,4 @@ Open for technical discussions, software engineering opportunities, cybersecurit
 
 <p align="left">
   <a href="https://www.linkedin.com/in/kritika-batra-ab6ab0350" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:kritika02056@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/kritika-2006" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+    <img src="
