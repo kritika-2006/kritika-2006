@@ -2,7 +2,7 @@
 
 # Hi There! I'm Kritika 👋
 
-### **B.Tech CS Engineering Student | Frontend Developer | Cybersecurity Enthusiast | Problem Solver**
+### **B.Tech CS Engineering Student | Frontend Developer | Cybersecurity Enthusiast | Problem Solver** 
 
 ---
 
